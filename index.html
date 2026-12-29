@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>zbbo · iPhone</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Helvetica Neue",Arial,sans-serif}
+  body{background:#f5f5f7;color:#1d1d1f;-webkit-font-smoothing:antialiased}
+  nav{position:sticky;top:0;backdrop-filter:saturate(180%) blur(20px);background:rgba(251,251,253,.8);padding:14px 24px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(0,0,0,.08)}
+  nav .logo{font-weight:700;font-size:20px}
+  nav a{color:#1d1d1f;text-decoration:none;font-size:14px;margin-left:20px;opacity:.85}
+  .hero{text-align:center;padding:90px 20px 40px}
+  .hero h1{font-size:56px;font-weight:700;letter-spacing:-.02em}
+  .hero p{font-size:24px;color:#6e6e73;margin-top:12px}
+  .btn{display:inline-block;margin-top:28px;background:#0071e3;color:#fff;padding:12px 26px;border-radius:980px;text-decoration:none;font-size:16px}
+  .btn:hover{background:#0077ed}
+  .phone{width:300px;height:610px;margin:50px auto;background:#000;border-radius:54px;padding:12px;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+  .screen{width:100%;height:100%;border-radius:44px;background:linear-gradient(160deg,#3a4a7a,#7a3a5e 55%,#e88ca0);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;position:relative;overflow:hidden}
+  .notch{position:absolute;top:12px;width:110px;height:30px;background:#000;border-radius:20px}
+  .screen .time{font-size:64px;font-weight:700}
+  .screen .date{font-size:16px;opacity:.9}
+  .grid{max-width:1024px;margin:40px auto;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .card{background:#fff;border-radius:28px;padding:36px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+  .card h3{font-size:24px;margin-bottom:10px}
+  .card p{color:#6e6e73;line-height:1.6;font-size:16px}
+  .dark{background:#000;color:#f5f5f7;border-radius:36px;max-width:1024px;margin:20px auto;padding:70px 36px;text-align:center}
+  .dark h2{font-size:40px}
+  .dark p{color:#a1a1a6;margin-top:14px;font-size:19px}
+  footer{text-align:center;color:#6e6e73;font-size:13px;padding:50px 20px}
+</style>
+</head>
+<body>
+<nav><span class="logo">zbbo</span><span><a href="#features">亮点</a><a href="#design">设计</a><a href="#buy">入手</a></span></nav>
+<section class="hero">
+  <h1>iPhone，强得很。</h1>
+  <p>圆角设计 · 流畅体验 · 这是 zbbo 的页面</p>
+  <a class="btn" href="#buy">了解更多</a>
+  <div class="phone"><div class="screen"><div class="notch"></div><div class="date" id="date"></div><div class="time" id="time"></div></div></div>
+</section>
+<section class="grid" id="features">
+  <div class="card"><h3>圆角，一切都圆</h3><p>卡片、按钮、手机边框，全部大圆角，苹果味拉满。</p></div>
+  <div class="card"><h3>毛玻璃导航</h3><p>顶部导航半透明模糊，滚动时内容从下面透出来。</p></div>
+  <div class="card"><h3>免费服务器上线</h3><p>这个页面部署在免费云服务器上，公开链接随时访问。</p></div>
+</section>
+<section class="dark" id="design"><h2>设计，向苹果看齐。</h2><p>大标题、留白、胶囊按钮、圆角卡片。</p></section>
+<section class="hero" id="buy"><h1 style="font-size:40px">就这么简单。</h1><a class="btn" href="#">开始</a></section>
+<footer>zbbo · 部署于免费服务器 · 页面为学习演示</footer>
+<script>
+  function tick(){var d=new Date();document.getElementById('time').textContent=d.getHours().toString().padStart(2,'0')+':'+d.getMinutes().toString().padStart(2,'0');document.getElementById('date').textContent=(d.getMonth()+1)+'月'+d.getDate()+'日';}
+  tick();setInterval(tick,10000);
+</script>
+</body>
+</html>
