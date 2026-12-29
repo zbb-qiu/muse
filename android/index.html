@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>zbbo · Android</title>
+<style>*{margin:0;box-sizing:border-box;font-family:Roboto,"PingFang SC",Arial,sans-serif}body{background:#0f1410;color:#e3e3e3}
+nav{background:#1a211c;padding:16px 24px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:700;color:#a8dab5}.hero{text-align:center;padding:80px 20px 30px}
+h1{font-size:52px}.hero p{color:#9aa79d;font-size:20px;margin-top:12px}
+.btn{display:inline-block;margin-top:26px;background:#a8dab5;color:#0f1f13;padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:600}
+.phone{width:290px;height:600px;margin:46px auto;background:#222;border-radius:36px;padding:10px;box-shadow:0 24px 70px rgba(0,0,0,.5)}
+.screen{height:100%;border-radius:28px;background:linear-gradient(165deg,#123524,#1d5c3f 55%,#7fb069);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
+.time{font-size:60px;font-weight:300}.grid{max-width:1000px;margin:30px auto;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:#1a211c;border-radius:24px;padding:32px}.card p{color:#9aa79d;line-height:1.6;margin-top:10px}
+footer{text-align:center;color:#7d8a80;padding:44px;font-size:13px}</style></head>
+<body><nav><span class="logo">zbbo</span><span>Android 风</span></nav>
+<section class="hero"><h1>Android，自由得很。</h1><p>Material 设计 · 圆角卡片 · zbbo 的页面</p><a class="btn" href="#f">了解更多</a>
+<div class="phone"><div class="screen"><div id="date"></div><div class="time" id="time"></div><div>Material You</div></div></div></section>
+<section class="grid" id="f"><div class="card"><h3>Material You</h3><p>大圆角、柔和配色、胶囊按钮，安卓味拉满。</p></div>
+<div class="card"><h3>深色主题</h3><p>深绿底色配浅绿强调色，护眼又好看。</p></div>
+<div class="card"><h3>免费服务器上线</h3><p>部署在 Back4app 免费容器上。</p></div></section>
+<footer>zbbo · Android 风页面 · 学习演示</footer>
+<script>function t(){var d=new Date();time.textContent=d.getHours().toString().padStart(2,'0')+':'+d.getMinutes().toString().padStart(2,'0');date.textContent=(d.getMonth()+1)+'月'+d.getDate()+'日'}t();setInterval(t,10000)</script>
+</body></html>
