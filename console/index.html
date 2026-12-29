@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>zbbo 中央控制台</title>
+<style>*{margin:0;box-sizing:border-box;font-family:-apple-system,"PingFang SC",Arial,sans-serif}body{background:#0b0f14;color:#e6edf3}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 20px}h1{font-size:32px}.sub{color:#8b949e;margin:8px 0 24px}
+.login{max-width:380px;margin:12vh auto;background:#161b22;border:1px solid #30363d;border-radius:24px;padding:36px;text-align:center}
+input{width:100%;padding:13px 16px;margin:10px 0;border-radius:14px;border:1px solid #30363d;background:#0d1117;color:#fff;font-size:16px}
+button{width:100%;padding:13px;border:0;border-radius:999px;background:#238636;color:#fff;font-size:16px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:#161b22;border:1px solid #30363d;border-radius:24px;padding:26px}
+.badge{display:inline-block;padding:4px 12px;border-radius:999px;background:#123524;color:#7ee787;font-size:13px}
+.card p{color:#8b949e;line-height:1.7;margin:12px 0;word-break:break-all}
+a.btn{display:inline-block;margin:6px 6px 0 0;padding:10px 18px;border-radius:999px;background:#21262d;color:#58a6ff;text-decoration:none;border:1px solid #30363d}
+a.primary{background:#1f6feb;color:#fff;border-color:#1f6feb}.err{color:#f85149;min-height:20px}
+</style></head><body>
+<div class="login" id="login"><h1>中央控制台</h1><p class="sub">登录后查看全部服务器</p>
+<input id="u" placeholder="账号" autocomplete="username"><input id="p" type="password" placeholder="密码" autocomplete="current-password">
+<div class="err" id="err"></div><button onclick="go()">登录</button>
+<p class="sub" style="font-size:13px;margin-top:16px">演示账号 zbbo / 密码 zbbo（正式使用请改）</p></div>
+<div class="wrap" id="main" style="display:none"><h1>中央控制台</h1><p class="sub">3 台服务器 · 全部已上线 · 源码 github.com/zbb-qiu/muse</p>
+<div class="grid">
+<div class="card"><h2>Railway</h2><span class="badge">已上线 · 中央控制台本站</span>
+<p>配置：1 vCPU / 0.5GB RAM，每月 $5 免费额度<br>域名：zbbo-iphone-production.up.railway.app</p>
+<a class="btn primary" href="https://zbbo-iphone-production.up.railway.app" target="_blank">打开公开页面</a>
+<a class="btn" href="https://railway.com/project/bfe2bee1-3780-4313-a4f1-e0605e6870d3" target="_blank">进入图形控制台</a></div>
+<div class="card"><h2>Render</h2><span class="badge">已上线 · 苹果风页面</span>
+<p>配置：512MB RAM / 0.1 CPU，闲置休眠<br>域名：zbbo-iphone.onrender.com</p>
+<a class="btn primary" href="https://zbbo-iphone.onrender.com" target="_blank">打开公开页面</a>
+<a class="btn" href="https://dashboard.render.com/web/srv-dcpof36k1f9s73ffp230" target="_blank">进入图形控制台</a></div>
+<div class="card"><h2>Back4app</h2><span class="badge">已上线 · 安卓风页面</span>
+<p>配置：0.25 CPU / 256MB RAM，不休眠<br>域名：zbboiphone-bjmhu0io.back4.app（临时链接）</p>
+<a class="btn primary" href="https://zbboiphone-bjmhu0io.back4.app/" target="_blank">打开公开页面</a>
+<a class="btn" href="https://containers.back4app.com/apps/d84765eb-36de-4556-b03b-64ae9141b0f3" target="_blank">进入图形控制台</a></div>
+</div></div>
+<script>function go(){if(u.value==='zbbo'&&p.value==='zbbo'){login.style.display='none';main.style.display='block'}else{err.textContent='账号或密码不对'}}
+p.addEventListener('keydown',e=>{if(e.key==='Enter')go()})</script></body></html>
